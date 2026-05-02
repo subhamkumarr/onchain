@@ -1,0 +1,21 @@
+{
+  "folders": [
+    {
+      "name": "root",
+      "path": "."
+    },
+    {
+      "name": "client",
+      "path": "packages/client"
+    },
+    {
+      "name": "contract",
+      "path": "packages/contract"
+    },
+    {
+      "name": "bridge",
+      "path": "packages/bridge"
+    }
+  ],
+  "settings": {}
+}
