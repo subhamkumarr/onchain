@@ -2,8 +2,6 @@
 
 ## Ask the future!!: an AI agent powered by real users and prediction markets.
 
-![slide](https://github.com/user-attachments/assets/5a700cfb-c0d5-4272-8e9b-b0d756a5d48a)
-
 
 ## 📌 Overview – What is WorldVisionAI?
 
